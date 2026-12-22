@@ -1,0 +1,13 @@
+{
+  "name": "nova-ai",
+  "version": "1.0.0",
+  "description": "Nova AI Discord Bot",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3",
+    "dotenv": "^16.4.7"
+  }
+}
